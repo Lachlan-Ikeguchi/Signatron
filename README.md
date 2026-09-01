@@ -1,12 +1,12 @@
 # Signatron
 ## The idea
-A handheld affordable multi-tool combining the features of a multimeter, an oscilloscope, and a serial protocol reader / sender.  The target market are students and hobbyist roboticist.
+A handheld affordable multi-tool combining the features of a multimeter, an oscilloscope, signal generator, and a serial protocol reader / sender.  The target market are students and hobbyist roboticist.
 
 ## Requirements
 To be successful, the device must:
 ### General
-- Have a wheel selector with 3 positions for multimeter mode, oscilloscope mode, and a serial interceptor mode.
-- Cost at a maximum of $500 AUD.
+- Have a wheel selector with 4 positions for multimeter mode, oscilloscope mode, signal generator mode, and a serial interceptor mode.
+- Cost at a maximum of $1000 AUD.
 - Have an in-build power supply via battery.
 - Charged using USB-C.
 - Accessible safety features such as fuses and breaker switches.
@@ -26,6 +26,9 @@ To be successful, the device must:
 - Have a 50 mm by 50 mm display.
 - Dial to move through phase.
 - Dial to scale shown amplitude.
+
+### Signal Generator Mode
+- Can produce a PWM with specified voltage amplitude, frequency, and duty cycle via existing dials.
 
 ### Serial Reader and Sender Mode
 - Read and send SPI.
