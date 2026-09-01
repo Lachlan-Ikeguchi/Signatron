@@ -1,1 +1,49 @@
 # Signatron
+## The idea
+A handheld affordable multi-tool combining the features of a multimeter, an oscilloscope, and a serial protocol reader / sender.  The target market are students and hobbyist roboticist.
+
+## Requirements
+To be successful, the device must:
+### General
+- Have a wheel selector with 3 positions for multimeter mode, oscilloscope mode, and a serial interceptor mode.
+- Cost at a maximum of $500 AUD.
+- Have an in-build power supply via battery.
+- Charged using USB-C.
+- Accessible safety features such as fuses and breaker switches.
+- Battery charge notification.
+
+### Multimeter Mode
+- Measure voltage up to 100V.
+- Measure current up to 10A.
+- Measure capacitance.
+- Measure inductance.
+- Measure resistance.
+- Validate connectivity.
+- Dial to switch between the modes.
+
+### Oscilloscope Mode
+- Measure up to 200 MHz.
+- Have a 50 mm by 50 mm display.
+- Dial to move through phase.
+- Dial to scale shown amplitude.
+
+### Serial Reader and Sender Mode
+- Read and send SPI.
+- Read and send I2C.
+- Read and send CAN.
+- Dial to switch between protocols.
+- Buffer to send 32 bytes in a row.
+- A row of buttons corresponding to 16 bits toggling on and off to append to the buffer with a specific "write" button.
+- A clear writing buffer button.
+- An intuitive display to read and see message being written.
+- Capture messages and store them.
+- Scroll through messages.
+
+## Architecture
+### FPGA
+- Used for hardware acceleration for heavy computation tasks.
+- Used for high-speed measurements and processing, i.e. the oscilloscope.
+
+### Microcontroller
+- Used for everything else and manages the FPGA.
+
