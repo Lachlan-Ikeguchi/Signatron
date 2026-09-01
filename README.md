@@ -38,12 +38,13 @@ To be successful, the device must:
 - Read and send SPI.
 - Read and send I2C.
 - Read and send CAN.
+- Read and send UART over TTL and RS-485.
 - Dial to switch between protocols.
 - Buffer to send 32 bytes in a row.
 - A row of buttons corresponding to 16 bits toggling on and off to append to the buffer with a specific "write" button.
 - A clear writing buffer button.
 - An intuitive display to read and see message being written.
-- Capture messages and store them.
+- Capture messages and store them on SD.
 - Scroll through messages.
 
 ## Architecture
