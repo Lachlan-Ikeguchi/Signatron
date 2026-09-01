@@ -9,12 +9,14 @@ To be successful, the device must:
 - Cost at a maximum of $1000 AUD.
 - Have an in-build power supply via battery.
 - Charged using USB-C.
-- Accessible safety features such as fuses and breaker switches.
-- Battery charge notification.
+- Accessible safety features such as fuses and breaker switches for over current and over-voltage protection.
+- Battery charge display.
 - Removable SD card port used for message capture and measurement storage.
+- Automatic circuit disconnection when over-voltage detected.
 
 ### Multimeter Mode
-- Measure voltage up to 100V.
+- Supports DC and AC.
+- Measure voltage up to 60 DCV and 25 ACV.
 - Measure current up to 10A.
 - Measure capacitance.
 - Measure inductance.
@@ -24,7 +26,7 @@ To be successful, the device must:
 
 ### Oscilloscope Mode
 - Measure up to 50 MHz in bandwidth @ 250 MHz sampling rate.
-- Have a 50 mm by 50 mm display.
+- Have a 3.5 inch 480 by 320 display.
 - Dial to move through phase.
 - Dial to scale phase shown.
 - Dial to scale shown amplitude.
