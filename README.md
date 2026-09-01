@@ -11,6 +11,7 @@ To be successful, the device must:
 - Charged using USB-C.
 - Accessible safety features such as fuses and breaker switches.
 - Battery charge notification.
+- Removable SD card port used for message capture and measurement storage.
 
 ### Multimeter Mode
 - Measure voltage up to 100V.
@@ -22,9 +23,10 @@ To be successful, the device must:
 - Dial to switch between the modes.
 
 ### Oscilloscope Mode
-- Measure up to 200 MHz.
+- Measure up to 50 MHz in bandwidth @ 250 MHz sampling rate.
 - Have a 50 mm by 50 mm display.
 - Dial to move through phase.
+- Dial to scale phase shown.
 - Dial to scale shown amplitude.
 
 ### Signal Generator Mode
